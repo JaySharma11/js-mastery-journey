@@ -93,4 +93,3 @@ simulateApiCall2(false).then((data) => {
     console.log(error); 
 })
 
-
